@@ -1,0 +1,27 @@
+const [selectedCategory, setSelectedCategory] = useState("All");
+
+<select
+  value={selectedCategory}
+  onChange={(e) => setSelectedCategory(e.target.value)}
+>
+  <option value="All">All</option>
+  <option value="Web Development">Web Development</option>
+  <option value="Programming">Programming</option>
+  <option value="Design">Design</option>
+  <option value="Data Science">Data Science</option>
+  <option value="Marketing">Marketing</option>
+  <option value="App Development">App Development</option>
+  <option value="Security">Security</option>
+  <option value="Cloud">Cloud</option>
+</select>
+
+const filteredCourses = courses.filter((course) => {
+  const matchesSearch =
+    course.title.toLowerCase().includes(searchTerm.toLowerCase());
+
+  const matchesCategory =
+    selectedCategory === "All" ||
+    course.category === selectedCategory;
+
+  return matchesSearch && matchesCategory;
+});

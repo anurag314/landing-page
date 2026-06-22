@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elevate Coders Academy — Learn to ship code, not just write it</title>
+<meta name="description" content="Elevate Coders Academy offers online programming courses in C, C++, Python, Java, Web Development, and Full Stack Development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="nav__inner">
+    <a class="nav__logo" href="#top">
+      <span class="logo-bracket">&lt;</span>Elevate<span class="logo-accent">Coders</span><span class="logo-bracket">/&gt;</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#courses">Courses</a>
+      <a href="#path">How it works</a>
+      <a href="#outcomes">Outcomes</a>
+    </nav>
+    <a href="#courses" class="btn btn--ghost nav__cta">Browse courses</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__text">
+      <p class="eyebrow">// online programming academy</p>
+      <h1 class="hero__title">
+        Stop tutorial-hopping.<br>
+        Start <span class="hl">shipping</span> code.
+      </h1>
+      <p class="hero__sub">
+        Structured courses in C, C++, Python, Java, Web Development and Full
+        Stack Development — built around one loop: watch, build, get reviewed,
+        move on. No dead-end playlists.
+      </p>
+      <div class="hero__actions">
+        <a href="#courses" class="btn btn--primary">Browse courses</a>
+        <a href="#path" class="btn btn--outline">See how the course works →</a>
+      </div>
+      <div class="hero__stats">
+        <div><strong>6</strong><span>tracks</span></div>
+        <div><strong>120+</strong><span>video lessons</span></div>
+        <div><strong>1:1</strong><span>mentor review</span></div>
+      </div>
+    </div>
+
+    <div class="hero__visual" aria-hidden="true">
+      <div class="editor">
+        <div class="editor__bar">
+          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+          <span class="editor__file">lesson_04_arrays.py</span>
+        </div>
+        <pre class="editor__code"><code><span class="ln">1</span><span class="tok-kw">def</span> <span class="tok-fn">two_sum</span>(nums, target):
+<span class="ln">2</span>    seen = {}
+<span class="ln">3</span>    <span class="tok-kw">for</span> i, n <span class="tok-kw">in</span> enumerate(nums):
+<span class="ln">4</span>        need = target - n
+<span class="ln">5</span>        <span class="tok-kw">if</span> need <span class="tok-kw">in</span> seen:
+<span class="ln">6</span>            <span class="tok-kw">return</span> [seen[need], i]
+<span class="ln">7</span>        seen[n] = i
+<span class="ln">8</span><span class="cursor">&nbsp;</span></code></pre>
+        <div class="editor__status">
+          <span class="status-dot"></span> Mark complete
+          <span class="status-progress"><span class="status-progress__fill"></span></span>
+          73%
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARNING PATH (the flow diagram, told as a horizontal journey) -->
+  <section class="path" id="path">
+    <p class="eyebrow eyebrow--center">// the loop</p>
+    <h2 class="section-title">One path, every course</h2>
+    <p class="section-sub">Every track on Elevate runs through the same loop, so once you know it, you never get lost in a course again.</p>
+
+    <ol class="path__rail">
+      <li class="path__step">
+        <span class="path__icon">🔍</span>
+        <h3>Browse &amp; search</h3>
+        <p>Filter by language or track and find the right course for where you are.</p>
+      </li>
+      <li class="path__step">
+        <span class="path__icon">📋</span>
+        <h3>Course details</h3>
+        <p>See the syllabus, lesson count, and what you'll be able to build by the end.</p>
+      </li>
+      <li class="path__step">
+        <span class="path__icon">🚀</span>
+        <h3>Enroll &amp; start</h3>
+        <p>One click into your dashboard — no setup friction, no waiting.</p>
+      </li>
+      <li class="path__step">
+        <span class="path__icon">🎬</span>
+        <h3>Watch &amp; build</h3>
+        <p>Video lessons with notes, downloadable resources, and chapter navigation.</p>
+      </li>
+      <li class="path__step">
+        <span class="path__icon">📈</span>
+        <h3>Progress tracked</h3>
+        <p>Mark lessons complete and get the next one suggested automatically.</p>
+      </li>
+      <li class="path__step">
+        <span class="path__icon">🏆</span>
+        <h3>Certify &amp; level up</h3>
+        <p>Finish the track, earn your certificate, get your next course recommended.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses" id="courses">
+    <p class="eyebrow eyebrow--center">// pick a track</p>
+    <h2 class="section-title">Courses</h2>
+    <p class="section-sub">Six tracks, one consistent lesson format. Search or scroll.</p>
+
+    <div class="courses__search">
+      <input type="text" placeholder="Search courses — try “python” or “full stack”" aria-label="Search courses">
+    </div>
+
+    <div class="course-grid">
+
+      <article class="course-card">
+        <span class="course-card__tag">Foundations</span>
+        <h3>C Programming</h3>
+        <p>Memory, pointers, and the machine underneath every language you'll ever use.</p>
+        <div class="course-card__meta"><span>18 lessons</span><span>Beginner</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+      <article class="course-card">
+        <span class="course-card__tag">Foundations</span>
+        <h3>C++</h3>
+        <p>Object-oriented systems programming, from classes to STL to performance.</p>
+        <div class="course-card__meta"><span>22 lessons</span><span>Beginner–Intermediate</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+      <article class="course-card course-card--featured">
+        <span class="course-card__tag">Most started</span>
+        <h3>Python</h3>
+        <p>Scripting, data structures, and automation — the most-requested first language.</p>
+        <div class="course-card__meta"><span>24 lessons</span><span>Beginner</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+      <article class="course-card">
+        <span class="course-card__tag">Backend</span>
+        <h3>Java</h3>
+        <p>OOP fundamentals through to backend services that run in production.</p>
+        <div class="course-card__meta"><span>20 lessons</span><span>Intermediate</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+      <article class="course-card">
+        <span class="course-card__tag">Web</span>
+        <h3>Web Development</h3>
+        <p>HTML, CSS, and JavaScript — build and ship real pages from lesson one.</p>
+        <div class="course-card__meta"><span>26 lessons</span><span>Beginner</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+      <article class="course-card course-card--featured">
+        <span class="course-card__tag">Capstone</span>
+        <h3>Full Stack (MERN)</h3>
+        <p>Mongo, Express, React, Node — tie everything together into one shipped app.</p>
+        <div class="course-card__meta"><span>32 lessons</span><span>Advanced</span></div>
+        <a href="#" class="course-card__link">View course details →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- DASHBOARD PREVIEW -->
+  <section class="dashboard" id="outcomes">
+    <div class="dashboard__text">
+      <p class="eyebrow">// your dashboard</p>
+      <h2 class="section-title section-title--left">Pick up exactly where you left off</h2>
+      <p class="section-sub section-sub--left">Every lesson you finish updates your progress and queues the next one. Your dashboard always knows what's next, so you don't have to.</p>
+      <ul class="dashboard__list">
+        <li><strong>Continue course</strong> — jump back into your last video lesson.</li>
+        <li><strong>Chapter navigation</strong> — move between chapters without losing notes.</li>
+        <li><strong>Resources</strong> — download the code and slides for every lesson.</li>
+        <li><strong>Certificates</strong> — earned automatically on course completion.</li>
+      </ul>
+    </div>
+    <div class="dashboard__visual" aria-hidden="true">
+      <div class="dash-card">
+        <div class="dash-card__row">
+          <span>Python — Data Structures</span>
+          <span class="badge badge--active">In progress</span>
+        </div>
+        <div class="status-progress status-progress--wide"><span class="status-progress__fill" style="width:73%"></span></div>
+        <p class="dash-card__next">Next up: <em>Lesson 09 — Hash Maps</em></p>
+      </div>
+      <div class="dash-card dash-card--done">
+        <div class="dash-card__row">
+          <span>Web Development</span>
+          <span class="badge badge--done">Completed ✓</span>
+        </div>
+        <p class="dash-card__next">Certificate issued. Recommended next: <em>Full Stack (MERN)</em></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="cta">
+    <h2>Your next course is one click away.</h2>
+    <p>Pick a track, start lesson one today, and let your dashboard handle the rest.</p>
+    <a href="#courses" class="btn btn--primary btn--lg">Browse courses</a>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <span>&lt;/&gt; Elevate Coders Academy</span>
+    <span>Empowering future developers.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

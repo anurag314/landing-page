@@ -1,0 +1,12 @@
+const [searchTerm, setSearchTerm] = useState("");
+
+<input
+  type="text"
+  placeholder="Search courses..."
+  value={searchTerm}
+  onChange={(e) => setSearchTerm(e.target.value)}
+/>
+
+const filteredCourses = courses.filter((course) =>
+  course.title.toLowerCase().includes(searchTerm.toLowerCase())
+);
